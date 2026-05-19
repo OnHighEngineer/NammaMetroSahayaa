@@ -1,0 +1,6 @@
+{
+  "name": "Namma Metro Sahaya",
+  "description": "A visual, first-timer's guide to Bengaluru Metro with offline station guides, exit finders, and bilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
